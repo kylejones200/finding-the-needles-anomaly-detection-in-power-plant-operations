@@ -21,11 +21,6 @@ dev = [
     "ruff>=0.9",
 ]
 
-[project.optional-dependencies]
-viz = [
-    "plotsmith>=0.1.5",
-]
-
 [project.scripts]
 plant-anomaly = "power_plant_anomaly.cli:main"
 
