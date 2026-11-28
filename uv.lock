@@ -838,20 +838,6 @@ wheels = [
 ]
 
 [[package]]
-name = "plotsmith"
-version = "0.1.5"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "matplotlib" },
-    { name = "numpy" },
-    { name = "pandas" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/f3/c3/f9119f4a3f13f2ce6f6d668354318297888388a7e18f33959a083e99dd6d/plotsmith-0.1.5.tar.gz", hash = "sha256:5854c45b26dbfb48477d75186551a0c1ed03b81e9b1d5d4e369a4d3024fdabf2", size = 25560, upload-time = "2026-01-09T17:09:19.545Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/91/7b/0c8455a84a0695fc8bfab8c459ab40e344f6d5688456f9edc7f2e8e422ea/plotsmith-0.1.5-py3-none-any.whl", hash = "sha256:872bfb1618180083fab2348affcd8b304ac78b07ec37fd762f72e58090c612c0", size = 22347, upload-time = "2026-01-09T17:09:17.976Z" },
-]
-
-[[package]]
 name = "pluggy"
 version = "1.6.0"
 source = { registry = "https://pypi.org/simple" }
@@ -875,11 +861,6 @@ dependencies = [
     { name = "torch" },
 ]
 
-[package.optional-dependencies]
-viz = [
-    { name = "plotsmith" },
-]
-
 [package.dev-dependencies]
 dev = [
     { name = "pytest" },
@@ -892,13 +873,11 @@ requires-dist = [
     { name = "matplotlib", specifier = ">=3.10.9" },
     { name = "numpy", specifier = ">=2.4.4" },
     { name = "pandas", specifier = ">=3.0.3" },
-    { name = "plotsmith", marker = "extra == 'viz'", specifier = ">=0.1.5" },
     { name = "pydantic", specifier = ">=2.10.0" },
     { name = "pyyaml", specifier = ">=6.0" },
     { name = "scikit-learn", specifier = ">=1.8.0" },
     { name = "torch", specifier = ">=2.0" },
 ]
-provides-extras = ["viz"]
 
 [package.metadata.requires-dev]
 dev = [
